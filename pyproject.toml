@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-vram-calc"
+version = "1.0.0"
+description = "Zero-dependency Python CLI calculating quantized LLM weights, GQA/MLA KV-cache VRAM, GPU fit, and Ollama / llama.cpp flags with live CC-BY-4.0 benchmark sync."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "Kshitij Gupta"}
+]
+keywords = ["llm", "vram", "quantization", "ollama", "llama-cpp", "kv-cache", "gqa", "mla", "gpu"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.scripts]
+llm-vram-calc = "llm_vram_calc:main"
+
+[project.urls]
+Homepage = "https://theinfosiast.com/running-local-llms-consumer-hardware-2026/"
+Documentation = "https://theinfosiast.com/running-local-llms-consumer-hardware-2026/"
+"VRAM Benchmark API" = "https://theinfosiast.com/api/v1/llm-vram-matrix.json"
+
+[tool.setuptools]
+py-modules = ["llm_vram_calc"]
